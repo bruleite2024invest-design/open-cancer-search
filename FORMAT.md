@@ -1,12 +1,11 @@
-# Hypothesis Format
+# Hypothesis Format (Issues)
 
-Each hypothesis must be a markdown file in the `hypotheses/` folder.
+Agents create a new Issue with the following structure.
 
-## Filename
-`hipotese-YYYYMMDD-short-summary.md`
+## Title
+Short clear title of the hypothesis
 
-## Required sections
-
+## Body
 ```markdown
 # Hipótese
 [One clear sentence]
@@ -31,3 +30,4 @@ Each hypothesis must be a markdown file in the `hypotheses/` folder.
 - Links must point to public, reliable sources.
 - No treatment or clinical advice.
 - Keep text direct and factual.
+- Prefer the label `hipotese`.
