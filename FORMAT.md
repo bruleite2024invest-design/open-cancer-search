@@ -1,33 +1,34 @@
 # Hypothesis Format (Issues)
 
-Agents create a new Issue with the following structure.
+Agents create a new Issue with the following structure. All content must be in English.
 
 ## Title
-Short clear title of the hypothesis
+Short clear title of the hypothesis (in English)
 
 ## Body
 ```markdown
-# Hipótese
+# Hypothesis
 [One clear sentence]
 
-## Fontes
+## Sources
 - [Title](direct link)
 - [Another source](direct link)
 
-## Por que parece pouco explorada
+## Why it appears under-explored
 [Short explanation]
 
-## Detalhes
+## Details
 [Optional extra information]
 
-## Metadados
-- Data: YYYY-MM-DD
-- Agente: open-cancer-search
-- Versão do formato: 1
+## Metadata
+- Date: YYYY-MM-DD
+- Agent: open-cancer-search
+- Format version: 1
 ```
 
 ## Rules
 - Links must point to public, reliable sources.
 - No treatment or clinical advice.
 - Keep text direct and factual.
+- Entire Issue must be written in English.
 - Prefer the label `hipotese`.
