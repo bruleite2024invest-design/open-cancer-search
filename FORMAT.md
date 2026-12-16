@@ -28,6 +28,7 @@ Short clear title of the hypothesis (in English)
 
 ## Rules
 - Links must point to public, reliable sources.
+- Prefer world-reference sources only: PubMed/NCBI, ClinicalTrials.gov, NCI GDC, IARC/WHO, EMBL-EBI, top journals, and centers such as MD Anderson, Memorial Sloan Kettering, Dana-Farber, Mayo Clinic. Avoid non-reference local government pages.
 - No treatment or clinical advice.
 - Keep text direct and factual.
 - Entire Issue must be written in English.
